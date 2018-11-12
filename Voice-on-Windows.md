@@ -4,8 +4,8 @@
     * Install the toolchain: `rustup install stable-gnu`
 2. MSYS2 mingw64:
     * Install [MSYS2](https://www.msys2.org/) here:
-        * 32-bit: [msys2-i686-latest.exe](repo.msys2.org/distrib/msys2-i686-latest.exe)
-        * 64-bit: [msys2-x86_64-latest.exe](repo.msys2.org/distrib/msys2-x86_64-latest.exe)
+        * 32-bit: [msys2-i686-latest.exe](http://repo.msys2.org/distrib/msys2-i686-latest.exe)
+        * 64-bit: [msys2-x86_64-latest.exe](http://repo.msys2.org/distrib/msys2-x86_64-latest.exe)
 
 ### Optional:
 You can build without these but serenity's examples depend on them residing in your `PATH` environment variable.
