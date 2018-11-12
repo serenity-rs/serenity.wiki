@@ -6,6 +6,7 @@
     * Install [MSYS2](https://www.msys2.org/) here:
         * 32-bit: [msys2-i686-latest.exe](http://repo.msys2.org/distrib/msys2-i686-latest.exe)
         * 64-bit: [msys2-x86_64-latest.exe](http://repo.msys2.org/distrib/msys2-x86_64-latest.exe)
+3. Serenity v0.5.11+
 
 ### Optional:
 You can build without these but serenity's examples depend on them residing in your `PATH` environment variable.
