@@ -1,3 +1,5 @@
+This is not required for v0.6.0+, it should just work there.
+
 ### Required:
 1. Rust Toolchain `stable-gnu`:
     * Install `rustup` here: https://rustup.rs/
